@@ -1,6 +1,4 @@
-// eslint and Prettier setup
-
-/*
+----------------------eslint and Prettier setup--------------------------------------
 
 1.npm install --save-dev eslint prettier eslint-config-prettier eslint-plugin-prettier
 2.npx eslint --init
@@ -9,3 +7,22 @@
 5.VS Code Setup for Auto-Fix on Save
 6.test the setup
 7.add eslint-plugin-playwright for better test linting */
+
+
+-----------------------Git remote repo setup--------------------------------------------
+git remote remove origin
+git remote add origin https://github.com/sumantaroy00/PlaywrightFabricGroup.git
+git branch -M main
+git push -u origin main
+git remote -v
+
+
+---------------------Setup in Local or CI/CD---------------------------------------------
+
+
+npm install
+npx playwright install --with-deps
+
+running tests for development environment - npm run test:development (setup is done in package.json scripts)
+
+
